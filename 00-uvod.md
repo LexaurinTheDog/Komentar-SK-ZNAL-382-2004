@@ -18,7 +18,7 @@ Komentár obsahuje doslovné znenie a vecný výklad každej jednotky zákona. Z
 
 ## Systematika zákona
 
-Zákon má podobu „veľkej novely“: čl. I obsahuje samotnú úpravu znalcov, tlmočníkov a prekladateľov, čl. II až XI sprievodné zmeny iných zákonov a ustanovenie o účinnosti. Čl. I sa člení na šesť častí:
+Zákon je tzv. hromadným zákonom: čl. I obsahuje samotnú úpravu znalcov, tlmočníkov a prekladateľov, čl. II až XI sprievodné zmeny iných zákonov a ustanovenie o účinnosti. Čl. I sa člení na šesť častí:
 
 1. **Prvá časť — Všeobecné ustanovenia (§ 1 – § 15a):** predmet a účel zákona, pojem znalca, tlmočníka a prekladateľa, znalečné a tlmočné, zoznam a podmienky zápisu fyzických a právnických osôb, osobitný zápis osôb so zahraničným oprávnením, dočasné pozastavenie, prerušenie a vyčiarknutie, poistenie, identifikačné znaky, vylúčenie, odmietnutie úkonu, mlčanlivosť, denník, ustanovenie osôb nezapísaných v zozname a vzťah k úprave služieb na vnútornom trhu.
 2. **Druhá časť — Znalci (§ 16 – § 19):** znalecká činnosť a jej úkony, znalecký posudok a ostatné úkony, znalecký ústav.
