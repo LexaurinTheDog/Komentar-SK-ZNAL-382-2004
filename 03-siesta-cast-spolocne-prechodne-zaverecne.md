@@ -20,6 +20,11 @@ Zákon o znalcoch teda obsahuje len odchýlky od správneho poriadku, ktoré maj
 
 Vo všetkom ostatnom – doručovanie, účastníctvo, dokazovanie, náležitosti rozhodnutia, rozklad proti rozhodnutiu ministerstva – sa postupuje podľa správneho poriadku. Ustanovenie sa uplatní na konania, v ktorých rozhoduje ministerstvo; neupravuje postavenie znalca, tlmočníka alebo prekladateľa v konaniach pred súdmi a inými orgánmi, ktoré sa riadi príslušnými procesnými predpismi.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžo/296/2015](https://obcan.justice.sk/content/public/item/3b2f0239-2e4f-4309-bdbb-65074acebf2e) — 28. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-296-2015.md)
+  > „V súvislosti s námietkou žalobcu, že správne orgány mali vo veci nariadiť ústne pojednávanie, najvyšší súd považuje za potrebné uviesť, že správne konanie sa v predmetnej veci riadilo Správnym poriadkom, na aplikáciu ktorého priamo odkazuje § 32 zákona č. 382/2004 Z.z.“
+
 ### § 33
 
 **Znenie predpisu:**
@@ -47,6 +52,12 @@ Písmeno a) sa týka znalečného a tlmočného – výšky, druhu, spôsobu a p
 Písmeno c) splnomocňuje ustanoviť zoznam znaleckých odborov a odvetví, zoznam jazykov a obsahové vymedzenie odborov a odvetví, čo je kľúčové pre členenie zoznamu (§ 4 ods. 3) a pre posúdenie, či úkon patrí do odboru (§ 11 ods. 4). Písmeno d) sa týka metód znaleckého určenia hodnoty majetku vrátane podniku, jeho časti alebo zložiek, ak to vyžadujú osobitné predpisy; súvisí s § 7 ods. 3 a § 16 ods. 4 a 5. Písmeno e) pokrýva identifikačné znaky, vedenie denníka a osnovu a obsah posudku a prekladu (§ 10, § 14, § 17, § 23). Písmeno f) upravuje určenie odborov, preukazovanie zahraničného oprávnenia a vyrovnávaciu skúšku (§ 7). Písmeno g) sa týka rozsahu a podmienok dohľadu (§ 27).
 
 Rozsah splnomocnenia ukazuje, že zákon upravuje najmä základný rámec, kým praktická „technika“ výkonu činnosti – tarify, odbory, osnovy posudkov – je obsiahnutá vo vykonávacej úprave, ktorú treba pri aplikácii zákona vždy zohľadniť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sžk/10/2019](https://obcan.justice.sk/content/public/item/9c0dabd2-e59c-4503-b5fb-320620a2eb44) — 30. 9. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžk-10-2019.md)
+  > „Práve toto posúdenie vníma kasačný súd ako realizáciu správneho uváženia pri výklade neurčitého právneho pojmu „vzdelanie v odbore", ktorú správny orgán uplatnil v nadväznosti na odkazujúcu právnu normu vyjadrenú v § 33 písm. b/ zákona č. 382/2004 Z.z. a v medziach podmienok vymedzených vo vyhláške č. 490/2004 Z.z.“
+  *Poznámka:* Pasáž je citáciou z rozsudku NS SR sp. zn. 4Sžk/38/2018, na ktorý kasačný súd nadviazal.
 
 ### § 33a — Spoločné ustanovenia k jednotnému kontaktnému miestu
 
@@ -125,6 +136,12 @@ Ustanovenie § 34 je prechodným ustanovením k pôvodnému zneniu zákona, ktor
 Keďže predchádzajúca úprava nepoznala samostatnú kategóriu prekladateľa, odsek 2 umožnil tlmočníkom požiadať o zápis aj ako prekladatelia, a to do 28. februára 2005. Odsek 3 ukladal „prevzatým“ osobám v stanovených lehotách preukázať bezúhonnosť, zaplatiť správny poplatok, predložiť poistnú zmluvu a nahlásiť údaje (do 28. februára 2005), a preukázať odborné minimum a odbornú skúšku (do 31. augusta 2007). Odseky 4 a 5 túto lehotu predĺžili do 31. augusta 2008 s podmienkou podania prihlášky na skúšku do 31. decembra 2007. Odsek 6 ustanovil lehoty, do ktorých ministerstvo rozhodlo o vyčiarknutí osôb, ktoré podmienky nesplnili.
 
 Všetky lehoty uplynuli, takže ustanovenie má v súčasnosti najmä historický význam. Môže však byť relevantné pri posudzovaní kontinuity zápisu staršieho znalca alebo tlmočníka, napríklad pri dĺžke zápisu ako podmienke pre zodpovednú osobu podľa § 6 ods. 1 písm. c).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/42/2013](https://www.nsud.sk/data/att/efc/626735.79e4ca.pdf) — 6. 5. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-42-2013.md)
+  > „Správne preto ustálil prvostupňový súd, keď vo svojom rozsudku konštatoval, že nedodržanie tejto lehoty nemá za následok zánik práva žalovaného vydať rozhodnutie o vyčiarknutí znalca. Pokiaľ by nedodržanie tejto lehoty znamenalo zánik práva žalovaného vydať predmetné rozhodnutie, musel by byť jej prepadný účinok stanovený v zákone, čo však nie je. Verejným záujmom obsiahnutým v predmetnom zákone je, aby výkon znaleckej činnosti bol vykonávaný len osobami, ktoré svoju odbornosť preukázali i odbornými skúškami.“
+  *Poznámka:* Ide o lehotu na rozhodnutie ministerstva o vyčiarknutí podľa prechodného ustanovenia § 34 ods. 6.
 
 ### § 35
 

@@ -50,6 +50,13 @@ Odsek 6 umožňuje pribrať konzultanta na čiastkové otázky; znalec musí v �
 
 Príklad: Znalec z odboru elektrotechnika potrebuje posúdiť čiastkovú otázku statiky konštrukcie, na ktorej je umiestnené zariadenie. Priberie konzultanta – statika – a v posudku vysvetlí, prečo túto otázku nemôže zodpovedať sám.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžh/2/2015](https://obcan.justice.sk/content/public/item/be56b445-6cc9-40ef-85d7-01587f38e84d) — 2. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžh-2-2015.md)
+  > „Už samotný zápis takejto osoby do zoznamu ju oprávňuje na vykonávanie znaleckej činnosti v rozsahu a formou uvedenom v § 16 zákona č. 382/2004 Z.z.“
+  >
+  > „Na druhej strane povinnosťou zadávateľa je vytvoriť znalcovi všetky nevyhnutné podmienky pre výkon znaleckej činnosti; v prípade štátnych orgánov sa tým rozumie aj jeho ustanovenie do konania právne aplikačným aktom. V prípade pochybností o ustanovení znalca do konania nie je možné tieto pochybnosti vykladať na ťarchu vykonávanej znaleckej činnosti.“
+
 ### § 17 — Znalecký posudok
 
 **Znenie predpisu:**
@@ -117,6 +124,16 @@ Ustanovenie dopĺňa § 17 pre ostatné úkony znaleckej činnosti, teda najmä 
 Odsek 2 vyjadruje zásadu primeranosti formy: druh znaleckého úkonu musí zodpovedať zložitosti skúmania a zodpovednosť za jeho výber nesie znalec. Ak však druh úkonu určil súd alebo iný orgán verejnej moci, zodpovednosť znalca za výber je vylúčená. Táto úprava súvisí s povinnosťou orgánu konzultovať so znalcom druh znaleckého úkonu (§ 16 ods. 7).
 
 Príklad: Na posúdenie zložitého mechanizmu dopravnej nehody so znaleckými výpočtami nepostačuje stručné odborné vyjadrenie; znalec, ktorý si pre súkromného zadávateľa zvolí takú formu, nesie za nevhodnú voľbu zodpovednosť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Asan/2/2021](https://obcan.justice.sk/content/public/item/9cb4b56a-b0e0-43b9-9c60-432b22b142f0) — 30. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Asan-2-2021.md)
+  > „Je preto nevyhnutné, aby bol uvedený nedostatok odstránený, a to buď riadnym ustanovením znalca postupom podľa § 36 Správneho poriadku, alternatívne vyžiadaním odborného vyjadrenia od znalca, ktoré bude spĺňať kvalitatívnu požiadavku podľa § 18 ods. 1 zákona č. 382/2004 Z. z., aby bolo zrejmé, aké konkrétne dôkazy vzal znalec pri svojej znaleckej činnosti do úvahy a akou úvahou sa riadil.“
+  >
+  > „Aj keď administratívne trestanie, nazývané aj ako malé trestné konanie, sa vyznačuje menej formálnym postupom, postup správnych orgánov nesmie byť svojvoľný a v rozpore so zákonom (primerane § 36 Správneho poriadku, resp. § 18 ods. 1 zákona č. 382/2004 Z. z.).“
+- *NS SR* [4Obo/8/2022](https://obcan.justice.sk/content/public/item/575cbf64-db7b-47ee-bfde-74e0a7ba26e9) — 29. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Obo-8-2022.md)
+  > „Len pre úplnosť odvolací súd dodáva, že ani ustanovenie § 18 zákona č. 382/2004 Z. z. zákona o znalcoch, tlmočníkoch a prekladateľoch a o zmene a doplnení niektorých zákonov (ďalej len „zákon č. 382/2004 Z. z.“) v znení platnom a účinnom do 30. júna 2018, v zmysle ktorého pri vykonávaní ostatných znaleckých úkonoch znaleckej činnosti znalec primerane použije ustanovenia o znaleckom posudku, teda pripojí k odbornému vyjadreniu tzv. doložku s vyhlásením znalca, v kontexte na ustanovenie § 209 ods. 2 CSP, tak ani tento postup nemôže mať za následok stotožnenie odborného vyjadrenia so znaleckým posudkom, resp. jeho dôkaznej váhy, práve s poukazom na primárny účel odlišnosti týchto dvoch procesných inštitútov.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 18 účinného do 30. 6. 2018; NS SR rozhodoval ako odvolací súd.
 
 #### DRUHÁ HLAVA — PODMIENKY ČINNOSTI ZNALECKÝCH ÚSTAVOV
 
@@ -401,6 +418,11 @@ Odsek 4 vymedzuje dôvody odloženia podnetu: zánik zodpovednosti, absencia del
 Podľa odseku 5 možno pri zjavných dôvodoch odložiť podnet bez preskúmania; odloženie je konečné a podávateľ sa o ňom informuje. Odsek 7 stanovuje, že po preskúmaní ministerstvo buď začne konanie o inom správnom delikte, alebo podnet odloží.
 
 Príklad: Žalovaný podá ministerstvu podnet, v ktorom tvrdí, že znalec v prebiehajúcom spore nesprávne ocenil vec. Ministerstvo podnet spravidla odloží podľa ods. 4 písm. e), ibaže by išlo o závažné porušenie verejného záujmu podľa ods. 6.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Asan/21/2019](https://obcan.justice.sk/content/public/item/45b270ea-9b98-44a6-9978-06b0d151cd99) — 6. 10. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Asan-21-2019.md)
+  > „Preto vzhľadom na predmet správneho súdnictva (§ 2 SSP, čl. 46 ods. 2 Ústavy SR) nemôže súdnemu prieskumu podliehať postup a oznámenie žalovaného pri realizácii pôsobnosti podľa ust. § 27 ods. 4 zákona č. 382/2004 Z.z. a podľa ust. § 4 ods. 3 zákona o sťažnostiach, nakoľko pri prešetrovaní podnetov a sťažností nekoná o právach sťažovateľa, ale koná vo verejnom záujme. Je výlučnou kompetenciou žalovaného posúdiť, či a do akej miery bol znalcom porušený verejný záujem na riadnom výkone ich činnosti a či začne alebo nezačne voči uvedeným znalcom správne konanie, resp. berúc do úvahy plynutie času, ktoré má za následok zánik zodpovednosti znalca za skutok, ktorý mohol byť iným správnym deliktom, vôbec možné a účelné správne konanie začínať ( § 27 ods. 7 z.č. 382/2004 Z.z. v znení do 30.06.2018, v súčasnosti § 26 ods. 7 z.č. 382/2004 Z.z.).“
 
 ### § 28 — Konanie o inom správnom delikte
 

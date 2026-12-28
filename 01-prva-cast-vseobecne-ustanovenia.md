@@ -68,6 +68,16 @@ Odsek 9 výslovne vylučuje, aby výkon činnosti bol podnikaním; znalec teda n
 
 Príklad: Dvaja spoluvlastníci si spoločne objednajú znalecký posudok o hodnote nehnuteľnosti. Znalec môže celé znalečné požadovať od ktoréhokoľvek z nich (ods. 6).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/119/2020](https://obcan.justice.sk/content/public/item/233e883a-b99a-48dc-93a3-c2d47b2da620) — 12. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-119-2020.md)
+  > „Vo vzťahu k námietke žalobcu, že výkon činnosti znalca nie je podľa § 2 ods. 9 zákona č. 382/2004 Z.z. podnikaním, najvyšší súd uvádza, že „samostatnú zárobkovú činnosť“ je možné chápať ako všeobecný pojem, ktorý v sebe zahŕňa na jednej strane podnikanie a živnosť (§ 2 Obchodného zákonníka, § 2 zákona č. 455/1991 Zb.) a na strane druhej tzv. inú samostatnú zárobkovú činnosť, do ktorej možno zaradiť práve činnosť znalcov.“
+- *NS SR* [5CdoVP/4/2026](https://obcan.justice.sk/content/public/item/38d6c0f9-286d-44a0-a6ae-a916b6c49b28) — 18. 6. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5CdoVP-4-2026.md)
+  > „Dovolací súd zdôrazňuje, že súdy nižších inštancií pri vykonávaní dokazovania a pri hodnotení dôkazov vychádzali z toho, že znalecký posudok … nie je v súdnom konaní možné akceptovať ako znalecký posudok podľa právnej úpravy účinnej na území Slovenskej republiky.“
+  >
+  > „Formálne vzaté, súdy nižších inštancií nemali k dispozícii dva rozdielne znalecké posudky, kedy by na odstránenie ich rozporov do úvahy prichádzalo nariadenie kontrolného znaleckého dokazovania.“
+  *Poznámka:* Posudok vypracovala osoba, ktorá nebola zapísaná v zozname ani ustanovená podľa § 15.
+
 ### § 3 — Znalečné a tlmočné
 
 **Znenie predpisu:**
@@ -113,6 +123,12 @@ Odsek 5 umožňuje tarifnú odmenu modifikovať: zvýšiť ju pri požiadavke na
 Odsek 6 demonštratívne vymedzuje hotové výdavky; podmienkou ich náhrady je účelnosť a preukázateľnosť. Odsek 7 priznáva náhradu za stratu času pri ceste na miesto odlišné od miesta výkonu činnosti zapísaného v zozname [§ 4 ods. 6 písm. a) bod 3]. Odsek 8 priznáva vyúčtovaniu povahu účtovného a daňového dokladu. Odsek 9 zrýchľuje úhradu: ak orgán uložil povinnosť zložiť preddavok, poukáže ho znalcovi, tlmočníkovi alebo prekladateľovi bez rozhodnutia do 30 dní od zloženia.
 
 Príklad: Súd vyžaduje posudok v lehote, ktorá si vyžiada prácu cez víkend; znalec môže uplatniť zvýšenie tarifnej odmeny podľa ods. 5 písm. a), o ktorom rozhodne súd.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obo/72/2011](https://obcan.justice.sk/content/public/item/2ec32a02-1ff9-454b-840b-3ee922dff4de) — 28. 2. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obo-72-2011.md)
+  > „Súd preto na predmetnú vec aplikoval správnu právnu normu a rovnako správne aplikoval aj jej obsah, pričom v rozhodnutí poukázal na skutočnosti, odôvodňujúce postup podľa citovaného ustanovenia, keďže znalec podal znalecký posudok až takmer tri mesiace po uplynutí predĺženého termínu na jeho podanie. Objektívne dôvody oneskoreného podania posudku, na ktoré znalec poukazuje, neboli v konaní preukázané.“
+  *Poznámka:* Ide o zníženie tarifnej odmeny podľa § 3 ods. 5 písm. b) pre oneskorené podanie posudku.
 
 ### § 4 — Zoznam znalcov, tlmočníkov a prekladateľov
 
@@ -271,6 +287,16 @@ Odseky 2 a 3 vymedzujú obsah žiadosti a prílohy. Bezúhonnosť si ministerstv
 Odsek 4 zakotvuje povinnosť vydať potvrdenie o prijatí žiadosti, čo súvisí s režimom služieb na vnútornom trhu (§ 15a). Podľa odseku 5 sa o zápise nevyhotovuje písomné rozhodnutie – zápis sa vykoná priamo, kým zamietnutie podľa odseku 6 je rozhodnutím v správnom konaní, proti ktorému sa možno brániť rozkladom.
 
 Odsek 7 obsahuje znenie sľubu, ktorý žiadateľ skladá do rúk ministra alebo poverenej osoby. Sľub zhrňuje základné povinnosti: dodržiavanie právnych predpisov a etických zásad, osobný, nestranný a nezaujatý výkon, plné využitie odborných znalostí a mlčanlivosť (porov. § 11 až § 13).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžk/41/2018](https://obcan.justice.sk/content/public/item/2c601170-159d-41ca-8fa8-aac2ff39367c) — 28. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžk-41-2018.md)
+  > „Niet pochybností o tom, že podmienky pre zápis podľa § 5 zák. č. 382/2004 Z.z. musia byť splnené v čase vykonania zápisu, ako aj nepretržite počas výkonu znaleckej činnosti. Nie je pritom vylúčené dodatočné zistenie, že subjekt tieto predpoklady nespĺňal ani pri zápise do zoznamu, pričom konaním ministerstva spravodlivosti (žalovaného) došlo k administratívnemu pochybeniu (tak ako v prípade sťažovateľky). Zápisom subjektu do zoznamu znalcov ministerstvo spravodlivosti potvrdzuje, že tento subjekt spĺňa hmotnoprávne podmienky na výkon činnosti znalca. Vytvára sa tak vyvrátiteľná právna domnienka o odbornej spôsobilosti tohto subjektu podávať znalecké úkony.“
+- *NSS SR* [2Sžk/10/2019](https://obcan.justice.sk/content/public/item/9c0dabd2-e59c-4503-b5fb-320620a2eb44) — 30. 9. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžk-10-2019.md)
+  > „Kasačný súd v súvislosti so zákonnou podmienkou vymedzenou v § 5 ods. 1 písm. c/ zákona č. 382/2004 Z.z., a to preukázanie „vzdelania v odbore, ktorý je predmetom žiadosti o zápis“ poukazuje na to, že práve novelizáciou zákona č. 382/2004 Z.z. a to zákonom č. 65/ 2018 Z.z. došlo k spresneniu formulácie požadovaného vzdelania spôsobom, ktorý podporuje východiská žalovaného, s ktorými sa kasačný súd stotožňuje.“
+  >
+  > „Kasačný súd sa preto z dôvodov uvedených v bodoch 30 až 36 tohto rozsudku musí stotožniť so závermi žalovaného a správneho súdu, že sťažovateľ nepreukázal, že získal vzdelanie v odbore, ktorého sa zápis týka t.j. v odbore Stavebníctvo a preto bol podľa § 5 ods. 6 zákona č. 382/2004 Z.z. daný zákonný dôvod na zamietnutie žiadosti sťažovateľa o zápis do zoznamu znalcov v odbore Stavebníctvo, odvetvie: Odhad hodnoty nehnuteľností.“
+  *Poznámka:* Žiadosť sa posudzovala podľa znenia účinného do 30. 6. 2018; žiadateľ mal vysokoškolské vzdelanie v odbore geodézia a kartografia.
 
 ### § 6
 
@@ -470,6 +496,15 @@ Odsek 6 ukladá vyčiarknutej osobe do 15 dní odovzdať ministerstvu preukaz a 
 
 Príklad: Poisťovňa vypovie znalcovi poistnú zmluvu a znalec napriek tomu odovzdá posudok. Ministerstvo je povinné ho vyčiarknuť podľa ods. 1 písm. b); popri tom prichádza do úvahy aj postih podľa § 26.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžk/41/2018](https://obcan.justice.sk/content/public/item/2c601170-159d-41ca-8fa8-aac2ff39367c) — 28. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžk-41-2018.md)
+  > „Aj keď sa kasačný súd stotožňuje s tvrdením sťažovateľky o tom, že v jej prípade odo dňa zápisu nenastali žiadne nové skutočnosti, pričom možno konštatovať, že žalovaný svojim predchádzajúcim postupom (vykonaním zápisu) fakticky potvrdil splnenie podmienok pre zápis sťažovateľky do zoznamu znalcov v odbore Stavebníctvo, je povinnosťou žalovaného dohliadať na výkon znaleckej činnosti. Niet pochybností o tom, že podmienky pre zápis podľa § 5 zák. č. 382/2004 Z.z. musia byť splnené v čase vykonania zápisu, ako aj nepretržite počas výkonu znaleckej činnosti.“
+  *Poznámka:* Rozhodnutie aplikuje § 8 ods. 1 písm. d) v znení do 30. 6. 2018; nesplnenie podmienok zápisu je podľa platného znenia dôvodom vyčiarknutia podľa § 8 ods. 1 písm. c).
+- *NS SR* [7Sžsk/77/2019](https://obcan.justice.sk/content/public/item/2aa6dedf-35da-4f1e-ad2a-a9627975d143) — 26. 8. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-77-2019.md)
+  > „Z uvedeného vyplýva, že nakoľko splnenie podmienky poistenia zodpovednosti za škodu je kľúčovou podmienkou riadneho vykonávania znaleckej činnosti, a navyše pokiaľ je táto skutočnosť zistiteľná z verejne dostupného registra, správny orgán ako zadávateľ znaleckého posudku mal na túto skutočnosť prihliadať. Pokiaľ tak nespravil, vystavil sa riziku, že znalcom vyhotovený znalecký posudok bude trpieť vadou nezákonnosti a ako taký nebude relevantným podkladom pre ďalšie konanie správneho orgánu.“
+  *Poznámka:* Rozhodnutie vychádza z § 8 ods. 1 písm. b) a c) v znení pred 1. 7. 2018 (vyčiarknutie pre nevznik alebo zánik poistenia).
+
 ### § 9 — Podmienky začatia výkonu činnosti
 
 **Znenie predpisu:**
@@ -495,6 +530,11 @@ Odsek 4 upravuje preukazovanie poistenia ministerstvu: do troch mesiacov od záp
 Porušenie povinnosti má dvojaké následky: výkon činnosti bez poistenia je dôvodom vyčiarknutia podľa § 8 ods. 1 písm. b) a zároveň môže byť iným správnym deliktom podľa § 26. Podľa § 19 ods. 5 sa ustanovenie § 9 nevzťahuje na Kriminalistický a expertízny ústav Policajného zboru.
 
 Príklad: Tlmočník je zapísaný do zoznamu 1. marca, poistenie uzavrie 10. marca a prvý úkon vykoná 12. marca. Postupuje správne; poistenie musí ministerstvu preukázať najneskôr do 1. júna.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/101/2019](https://obcan.justice.sk/content/public/item/cd654f7d-5da4-4ad6-a698-007bc2e4587c) — 29. 7. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-101-2019.md)
+  > „Preto zo strany správneho orgánu (ako zadávateľa vypracovania znaleckého posudku) je nutné hodnotiť celý proces utvárania znaleckého posudku (treba skúmať aj osobu znalca, najmä čo do splnenia podmienky jeho odbornosti vo vzťahu ku skúmanej veci, prípadne podmienku plynúcu z § 9 ods. 1,2 zákona č. 382/2004 Z.z. … vrátane prípravy znaleckého skúmania, zabezpečovania podkladov, priebehu znaleckého skúmania ako aj záverov, avšak v tom smere, či tieto vychádzajú z podkladov, ktoré mal znalec k dispozícii a či sa znalec vysporiadal so všetkými skutočnosťami relevantnými pre riadne objasnenie skutkového stavu veci a či nenechal pri svojom postupe otvorenú žiadnu otázku, prípadne, či zodpovedal stanovené otázky tak, že to nevyvoláva akékoľvek pochybnosti o ich správnosti.“
 
 ### § 10 — Identifikačné znaky
 
@@ -551,6 +591,16 @@ Odsek 3 obsahuje pravidlo o odbornej pôsobnosti: zapísaná osoba nesmie vykona
 Ustanovenie úzko nadväzuje na § 12 (povinné odmietnutie úkonu) a na sľub podľa § 5 ods. 7, v ktorom sa zapísaná osoba zaväzuje konať nestranne a nezaujato.
 
 Príklad: Znalec z odboru stavebníctvo má oceniť byt, ktorý predáva jeho švagor. Pre pomer k osobe, ktorej sa úkon týka, je vylúčený a musí úkon odmietnuť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/8/2022](https://obcan.justice.sk/content/public/item/02821783-c5c6-49b4-90a2-3943d9f74b7b) — 30. 11. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-8-2022.md)
+  > „V prípade znalca ale nie je možné primerane použiť ustanovenie § 49 ods. 2 CSP, pretože toto ustanovenie sa vzťahuje výlučne k osobe sudcu rozhodujúceho v spore a k samotnému rozhodovaciemu procesu. Znalec v konaní len podáva odborné vyjadrenie k určitej otázke, pričom sa v rámci svojej činnosti ani nemôže vyjadriť k otázkam právnym a právnemu posúdeniu sporu, ktoré patrí výlučne a zásadne len súdu. Na rozhodovacom procese sa znalec nepodieľa a preto ani nemôže byť vylúčený z konania podľa § 49 ods. 2 CSP.“
+  >
+  > „Samotná skutočnosť, že znalec podal znalecký posudok už v rámci trestného konania, bez ďalšieho automaticky nezakladá jeho zaujatosť pri podávaní následného znaleckého posudku v inom konaní a to ani len z dôvodu, že sa už oboznámil so skutočnosťami týkajúcimi sa posudzovanej otázky.“
+- *NS SR* [1Sžd/28/2014](https://www.nsud.sk/data/att/29c/613211.b395b6.pdf) — 25. 8. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžd-28-2014.md)
+  > „Na druhej strane sa však od účastníkov nepožaduje prezentácia mimoriadne odborných znalostí, názorov či odborných posudkov, a hoci by pochopenie a analýza určitých skutkových súvislostí vychádzali aj z osobitných schopností účastníka, aké sa napríklad očakávajú od znalca, ktorý je zapísaný v dotknutom znaleckom odbore a príslušnom odvetví znaleckej činnosti, konajúci súd nesmie od žalobcu ako páchateľa tvrdeného dopravného priestupku ani tieto znalecké závery vyžadovať (a contrario § 127 ods. 1 a 4 v spojení s § 246c ods. 1 O.s.p.) a ani pre dané konanie pripustiť delegáciu do postavenia znalca, nakoľko je a priori pre svoj postoj k prejednávanej veci v zmysle § 11 ods. 1 zákona č. 382/2004 Z. z. … vylúčený z vykonávania znaleckej činnosti.“
+  *Poznámka:* Rozhodnutie vychádza z procesnej úpravy Občianskeho súdneho poriadku; ide o vylúčenie účastníka konania z postavenia znalca vo vlastnej veci.
 
 ### § 12 — Odmietnutie výkonu činnosti
 
@@ -612,6 +662,13 @@ Odsek 5 rozširuje povinnosť na konzultanta (§ 16 ods. 6), korektora a poradcu
 
 Príklad: Znalkyňa z odboru psychológie chce na odbornej konferencii prezentovať kazuistiku z posudku pre opatrovnícke konanie. Smie tak urobiť len po dôslednej anonymizácii, ktorá vylúči identifikáciu dieťaťa a rodičov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Asan/8/2018](https://obcan.justice.sk/content/public/item/18e1387f-06e1-4dc8-ad82-f2fcf18f657f) — 25. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Asan-8-2018.md)
+  > „Zo samotnej podstaty výkonu dohľadu nad vykonávaním znaleckej činnosti zo strany štátneho orgánu (ktorého neoddeliteľnou súčasťou je aj oboznamovanie sa so skutočnosťami, na ktoré sa inak vzťahuje povinnosť mlčanlivosti podľa § 13 zák. č. 382/2004 Z.z.) v spojení z povinnosťou znalca poskytnúť na tento účel súčinnosť vyplýva oprávnenie dohliadajúceho štátneho orgánu oboznámiť sa so skutočnosťami zistenými znalcom pri výkone jeho činnosti. Podmieňovanie súčinnosti predchádzajúcim zbavením mlčanlivosti ministrom spravodlivosti by v týchto prípadoch značne sťažovalo výkon dohľadu.“
+  >
+  > „Vyššie uvedená zmena (pokiaľ ide o § 13 ods. 4) oproti predchádzajúcej právnej úprave podľa názoru kasačného súdu nepredstavuje „názorový obrat zákonodarcu", ktorý by svojou účinnosťou zavádzal zúženie povinnosti mlčanlivosti znalcov pri výkone dohľadu, ale jeho precizáciu.“
+
 ### § 14 — Denník
 
 **Znenie predpisu:**
@@ -627,6 +684,12 @@ Denník má viacero funkcií. Poradové číslo úkonu v denníku sa uvádza v z
 Nevedenie denníka alebo zapisovanie nesprávnych údajov je porušením povinnosti, ktoré môže byť iným správnym deliktom podľa § 26. Podľa § 19 ods. 5 sa povinnosť viesť denník nevzťahuje na Kriminalistický a expertízny ústav Policajného zboru. Osoby ustanovené ad hoc podľa § 15 nie sú zapísané v zozname, a preto povinnosť podľa § 14 ods. 1 na ne nedopadá.
 
 Príklad: Prekladateľ vyhotoví v jeden deň tri úradné preklady pre rôznych klientov. Každý zapíše pod samostatným poradovým číslom a toto číslo uvedie v príslušnej prekladateľskej doložke.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžo/296/2015](https://obcan.justice.sk/content/public/item/3b2f0239-2e4f-4309-bdbb-65074acebf2e) — 28. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-296-2015.md)
+  > „V zmysle § 14 ods. 1 zákona č. 382/2004 Z.z. má znalec (žalobca) povinnosť viesť o svojich úkonoch denník, tento archivovať, pričom dohľadom nad činnosťou znalcov zákonodarca poveril Ministerstvo spravodlivosti Slovenskej republiky. Znalec je povinný predložiť ministerstvu denník na kontrolu kedykoľvek, keď bude o to požiadaný.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia; podľa platného znenia sa denník vedie v elektronickej podobe.
 
 ### § 15 — Výkon činnosti osobami nezapísanými v zozname
 
@@ -649,6 +712,19 @@ Odsek 2 podmieňuje vykonanie úkonu zložením sľubu podľa § 5 ods. 7 pred o
 Takto ustanovená osoba je znalcom, tlmočníkom alebo prekladateľom podľa § 2 ods. 1 písm. b), smie pracovať len pre orgán verejnej moci (§ 2 ods. 5) a vzťahujú sa na ňu povinnosti, ktoré nie sú viazané na zápis v zozname, najmä nestrannosť (§ 11 ods. 1 a 2) a mlčanlivosť (§ 13).
 
 Príklad: V trestnom konaní je potrebné tlmočenie z menej rozšíreného jazyka, pre ktorý nie je v zozname zapísaný nijaký tlmočník. Orgán činný v trestnom konaní ustanoví vysokoškolského lektora tohto jazyka, ktorý súhlasí a pred orgánom zloží sľub.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžk/33/2020](https://obcan.justice.sk/content/public/item/ea884218-2d99-478f-b106-15cf12d1db8f) — 3. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-33-2020.md)
+  > „Z obsahu spisu je zrejmé, že znalec zložil sľub predtým, ako bol za znalca právoplatne ustanovený, t.j. pred právoplatnosťou rozkladom napadnutého prvostupňového správneho rozhodnutia, avšak táto skutočnosť sama o sebe nemôže mať vplyv na zákonnosť preskúmavaného rozhodnutia žalovaného.“
+  >
+  > „Z príslušného ustanovenia nevyplýva, že by mal byť súhlas znalca realizovaný písomnou formou; podľa názoru súdu súhlas znalca je absorbovaný v samotnom sľube znalca, keďže pokiaľ by znalec nesúhlasil s ustanovením, isto by neskladal sľub.“
+- *NS SR* [3Tdo/59/2019](https://www.nsud.sk/data/att/253/515800.b6b271.pdf) — 5. 2. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Tdo-59-2019.md)
+  > „Najvyšší súd dodáva, že ak sa preukáže, že k obsahu posudku treba vyslúchnuť právnickou osobou určeného znalca (§ 147 ods. 3 druhá veta Trestného poriadku), ktorý posudok vypracoval a takáto osoba nie je zapísaná v zozname znalcov, je podmienkou jeho výsluchu ako znalca zloženie sľubu.“
+  >
+  > „Neobstojí pritom argumentácia obvineného, podľa ktorej zloženie sľubu osobou, ktorá dotknutý znalecký posudok vypracovala podľa § 15 ods. 2 zákona č. 382/2004 Z. z. až po okamihu skutočného predloženia znaleckého posudku súdu, po jeho vypracovaní, do zápisnice o hlavnom pojednávaní bráni tomu, aby bol znalecký posudok považovaný za použiteľný dôkaz.“
+- *NS SR* [1Sža/31/2012](https://www.nsud.sk/data/att/62d/664124.2bdaa9.pdf) — 12. 2. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sža-31-2012.md)
+  > „Z citovaného ustanovenia zákona o znalcoch, tlmočníkoch a prekladateľoch a o zmene a doplnení niektorých zákonov vyplýva, že hoci správny orgán môže ustanoviť v konaní tlmočníka ad hoc, teda takého, ktorý nie je zapísaný v zozname tlmočníkov, môže tak urobiť len za splnenia ustanovených podmienok.“
 
 ### § 15a — Vzťah k všeobecnému predpisu o službách na vnútornom trhu
 

@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár obsahuje doslovné znenie a vecný výklad každej jednotky zákona. Znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex bez ručných úprav; výklad vznikol bez komerčných právnych databáz a opiera sa o samotný text zákona, jeho poznámky pod čiarou a vnútorné súvislosti medzi ustanoveniami. **Judikatúra nie je súčasťou tejto verzie.** Príklady uvedené vo výklade sú fiktívne a slúžia len na ilustráciu.
+Komentár obsahuje doslovné znenie a vecný výklad každej jednotky zákona. Znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex bez ručných úprav; výklad vznikol bez komerčných právnych databáz a opiera sa o samotný text zákona, jeho poznámky pod čiarou a vnútorné súvislosti medzi ustanoveniami. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Príklady uvedené vo výklade sú fiktívne a slúžia len na ilustráciu.
 
 ## Základné údaje
 
