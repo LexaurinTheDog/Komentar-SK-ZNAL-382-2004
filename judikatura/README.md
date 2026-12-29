@@ -26,6 +26,4 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 19 rozhodnutí,
 | NSS SR | [2Sžk/10/2019](NSS-SR-2Sžk-10-2019.md) | 30. 9. 2021 | rozsudok | § 5; § 33 | [NSS-SR-2Sžk-10-2019.md](NSS-SR-2Sžk-10-2019.md) |
 | NSS SR | [6Sžk/33/2020](NSS-SR-6Sžk-33-2020.md) | 3. 4. 2023 | rozsudok | § 15 | [NSS-SR-6Sžk-33-2020.md](NSS-SR-6Sžk-33-2020.md) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (27):** § 1, § 4, § 6, § 7, § 7a, § 7b, § 10, § 12, § 15a, § 17, § 19, § 20, § 22, § 25, § 26, § 28, § 30, § 33a, § 33b, § 35, § 35a, § 36, § 37, § 37a, § 37b, § 37c, § 38
-
-Ďalších 3 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+**Ustanovenia bez judikatúry z miestnych zdrojov (30):** § 1, § 4, § 6, § 7, § 7a, § 7b, § 10, § 12, § 15a, § 17, § 19, § 20, § 21, § 22, § 23, § 24, § 25, § 26, § 28, § 30, § 33a, § 33b, § 35, § 35a, § 36, § 37, § 37a, § 37b, § 37c, § 38
