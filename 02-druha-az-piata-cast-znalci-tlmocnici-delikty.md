@@ -57,6 +57,10 @@ Príklad: Znalec z odboru elektrotechnika potrebuje posúdiť čiastkovú otázk
   >
   > „Na druhej strane povinnosťou zadávateľa je vytvoriť znalcovi všetky nevyhnutné podmienky pre výkon znaleckej činnosti; v prípade štátnych orgánov sa tým rozumie aj jeho ustanovenie do konania právne aplikačným aktom. V prípade pochybností o ustanovení znalca do konania nie je možné tieto pochybnosti vykladať na ťarchu vykonávanej znaleckej činnosti.“
 
+**Rozsah pôvodného zadania znalcom a potreba doplnenia.** Posudok z trestného konania neodpovedal na otázku, či a kedy mohli byť príznaky ochorenia pozorovateľné pre osoby v blízkosti vojaka. Znalci takú úlohu pôvodne nedostali. NS vytkol správnemu orgánu, že rozpory so svedeckými poznatkami neobjasnil. Doplnok k posudku uviedol ako jednu z možností opätovného odborného posúdenia.
+
+*NS SR, rozsudok zo dňa 18. 11. 2014, [1Sžso/58/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=167147), ECLI:SK:NSSR:2014:1012201290.1.*
+
 ### § 17 — Znalecký posudok
 
 **Znenie predpisu:**
@@ -110,6 +114,10 @@ Odsek 6 vymedzuje znaleckú doložku ako neoddeliteľnú súčasť posudku: iden
 Odseky 7 až 9 upravujú potvrdenie, doplnenie a vysvetlenie posudku. Doplnenie je namieste pri nových skutočnostiach na žiadosť zadávateľa [písm. a)] alebo na odstránenie metodických či formálnych chýb z vlastného podnetu alebo na výzvu [písm. b)]; v druhom prípade bez zbytočného odkladu a bez nároku na odmenu. Doplnením nemožno meniť účel úkonu. Odsek 10 ukladá desaťročnú povinnosť uschovávať rovnopis posudku a samostatných príloh.
 
 Príklad: Po odovzdaní posudku o hodnote pozemku znalec zistí, že použil nesprávny koeficient polohy. Z vlastného podnetu vyhotoví doplnenie s novou doložkou a číslom úkonu z denníka, za ktoré mu odmena nepatrí.
+
+**Chýbajúca doložka pri pracovisku pribratom na jediný úkon.** Najvyšší súd uznal, že posudok doložku neobsahoval. Právnická osoba pribratá podľa § 147 ods. 2 Trestného poriadku však nemohla uviesť odvetvie zápisu ani poradové číslo úkonu v denníku ako zapísaný znalec. Za týchto okolností absencia doložky nevylúčila použitie posudku. Pri čítaní rozhodnutia treba rozlíšiť dve znenia zákona. Dňa 13. marca 2017, keď bol posudok vypracovaný, upravoval obsah doložky odsek 5. Dovolací súd v roku 2020 citoval odsek 6.
+
+*NS SR, uznesenie zo dňa 5. 2. 2020, [3Tdo/59/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127566), ECLI:SK:NSSR:2020:1612010223.1.*
 
 ### § 18 — Ostatné úkony znaleckej činnosti
 
