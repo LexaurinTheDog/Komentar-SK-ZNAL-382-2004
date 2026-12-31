@@ -78,6 +78,10 @@ Príklad: Dvaja spoluvlastníci si spoločne objednajú znalecký posudok o hodn
   > „Formálne vzaté, súdy nižších inštancií nemali k dispozícii dva rozdielne znalecké posudky, kedy by na odstránenie ich rozporov do úvahy prichádzalo nariadenie kontrolného znaleckého dokazovania.“
   *Poznámka:* Posudok vypracovala osoba, ktorá nebola zapísaná v zozname ani ustanovená podľa § 15.
 
+**Tlmočenie osobou mimo zoznamu.** Pri námietke proti výsluchom vo veci prevádzačstva Najvyšší súd vychádzal z oboch možností uvedených v odseku 1. Samotné nezapísanie tlmočníka do zoznamu nevylučovalo jeho účasť. Súd preto skúmal splnenie podmienok ustanovenia na konkrétny úkon podľa § 15.
+
+*NS SR, uznesenie zo dňa 23. 10. 2019, [3Tdo/39/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128808), ECLI:SK:NSSR:2019:7717012347.1.*
+
 ### § 3 — Znalečné a tlmočné
 
 **Znenie predpisu:**
@@ -297,6 +301,10 @@ Odsek 7 obsahuje znenie sľubu, ktorý žiadateľ skladá do rúk ministra alebo
   >
   > „Kasačný súd sa preto z dôvodov uvedených v bodoch 30 až 36 tohto rozsudku musí stotožniť so závermi žalovaného a správneho súdu, že sťažovateľ nepreukázal, že získal vzdelanie v odbore, ktorého sa zápis týka t.j. v odbore Stavebníctvo a preto bol podľa § 5 ods. 6 zákona č. 382/2004 Z.z. daný zákonný dôvod na zamietnutie žiadosti sťažovateľa o zápis do zoznamu znalcov v odbore Stavebníctvo, odvetvie: Odhad hodnoty nehnuteľností.“
   *Poznámka:* Žiadosť sa posudzovala podľa znenia účinného do 30. 6. 2018; žiadateľ mal vysokoškolské vzdelanie v odbore geodézia a kartografia.
+
+**Sľub tlmočníka a označenie odseku.** Najvyšší súd vychádzal zo zistenia, že nezapísaný tlmočník zložil sľub. V odôvodnení odkázal na § 5 ods. 6. V znení účinnom pri výsluchoch v máji a júni 2017 aj pri rozhodnutí v októbri 2019 však § 15 ods. 2 odkazoval na sľub podľa § 5 ods. 7. Odsek 6 v oboch obdobiach upravoval zamietnutie žiadosti o zápis.
+
+*NS SR, uznesenie zo dňa 23. 10. 2019, [3Tdo/39/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128808), ECLI:SK:NSSR:2019:7717012347.1.*
 
 ### § 6
 
@@ -602,6 +610,10 @@ Príklad: Znalec z odboru stavebníctvo má oceniť byt, ktorý predáva jeho š
   > „Na druhej strane sa však od účastníkov nepožaduje prezentácia mimoriadne odborných znalostí, názorov či odborných posudkov, a hoci by pochopenie a analýza určitých skutkových súvislostí vychádzali aj z osobitných schopností účastníka, aké sa napríklad očakávajú od znalca, ktorý je zapísaný v dotknutom znaleckom odbore a príslušnom odvetví znaleckej činnosti, konajúci súd nesmie od žalobcu ako páchateľa tvrdeného dopravného priestupku ani tieto znalecké závery vyžadovať (a contrario § 127 ods. 1 a 4 v spojení s § 246c ods. 1 O.s.p.) a ani pre dané konanie pripustiť delegáciu do postavenia znalca, nakoľko je a priori pre svoj postoj k prejednávanej veci v zmysle § 11 ods. 1 zákona č. 382/2004 Z. z. … vylúčený z vykonávania znaleckej činnosti.“
   *Poznámka:* Rozhodnutie vychádza z procesnej úpravy Občianskeho súdneho poriadku; ide o vylúčenie účastníka konania z postavenia znalca vo vlastnej veci.
 
+**Výnimka pri ustanovení súdom a výber špecializácie.** Najvyšší súd vzal do úvahy výnimku podľa vtedajšieho odseku 3 pre znalca ustanoveného súdom. Napriek nej poukázal na dostupnosť špecialistov na ocenenie stavebných prác a na význam posudku pre výšku škody. Po námietke obhajoby žiadal pochybnosť o jeho záveroch objasniť. V prepise je zákon o znalcoch označený číslom 82/2004, hoci citované pravidlo zodpovedá § 11 ods. 3 zákona č. 382/2004 Z. z. v znení z roku 2017.
+
+*Najvyšší súd SR, uznesenie zo dňa 14. 11. 2017, [2To/13/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=142270), ECLI:SK:NSSR:2017:9516100014.2.*
+
 ### § 12 — Odmietnutie výkonu činnosti
 
 **Znenie predpisu:**
@@ -725,6 +737,10 @@ Príklad: V trestnom konaní je potrebné tlmočenie z menej rozšíreného jazy
   > „Neobstojí pritom argumentácia obvineného, podľa ktorej zloženie sľubu osobou, ktorá dotknutý znalecký posudok vypracovala podľa § 15 ods. 2 zákona č. 382/2004 Z. z. až po okamihu skutočného predloženia znaleckého posudku súdu, po jeho vypracovaní, do zápisnice o hlavnom pojednávaní bráni tomu, aby bol znalecký posudok považovaný za použiteľný dôkaz.“
 - *NS SR* [1Sža/31/2012](https://www.nsud.sk/data/att/62d/664124.2bdaa9.pdf) — 12. 2. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sža-31-2012.md)
   > „Z citovaného ustanovenia zákona o znalcoch, tlmočníkoch a prekladateľoch a o zmene a doplnení niektorých zákonov vyplýva, že hoci správny orgán môže ustanoviť v konaní tlmočníka ad hoc, teda takého, ktorý nie je zapísaný v zozname tlmočníkov, môže tak urobiť len za splnenia ustanovených podmienok.“
+
+**Dostupnosť zapísaného tlmočníka.** Pri posúdení výsluchov z roku 2017 súd zohľadnil, že najbližší zapísaný tlmočník mal miesto výkonu činnosti v Košiciach, 71 km od miesta výsluchu. Pribratie nezapísaného tlmočníka, ktorý zložil sľub, v okolnostiach prípadu akceptoval. Pri výsluchoch bola prítomná aj obhajkyňa. Súd neurčil všeobecnú vzdialenostnú hranicu.
+
+*NS SR, uznesenie zo dňa 23. 10. 2019, [3Tdo/39/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128808), ECLI:SK:NSSR:2019:7717012347.1.*
 
 ### § 15a — Vzťah k všeobecnému predpisu o službách na vnútornom trhu
 
